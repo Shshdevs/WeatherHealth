@@ -1,0 +1,25 @@
+package com.praktika.weatherhealth.domain.enums
+
+enum class RiskReason {
+    PRESSURE_RISE,
+    PRESSURE_DROP,
+    PRESSURE_SWING,
+
+    TEMPERATURE_RISE,
+    TEMPERATURE_DROP,
+    TEMPERATURE_SWING,
+
+    HIGH_HUMIDITY,
+    LOW_HUMIDITY,
+
+    STRONG_WIND,
+    PRECIPITATION,
+    THUNDERSTORM,
+
+    GEOMAGNETIC_STORM,
+
+    LOW_SUNLIGHT,
+    HEAT_STRESS,
+    COLD_STRESS,
+    HIGH_POLLEN,
+}

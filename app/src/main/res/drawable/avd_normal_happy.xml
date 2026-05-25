@@ -1,0 +1,16 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_face_mood">
+
+    <target
+        android:name="eye_left"
+        android:animation="@animator/left_eye_normal_happy"/>
+
+    <target
+        android:name="eye_right"
+        android:animation="@animator/right_eye_normal_happy"/>
+
+    <target
+        android:name="mouth"
+        android:animation="@animator/mouth_normal_happy"/>
+
+</animated-vector>

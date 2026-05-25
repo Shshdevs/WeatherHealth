@@ -1,0 +1,16 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/smile_beam">
+
+    <target
+        android:name="eye_left"
+        android:animation="@animator/left_eye_happy_normal" />
+
+    <target
+        android:name="eye_right"
+        android:animation="@animator/right_eye_happy_normal" />
+
+    <target
+        android:name="mouth"
+        android:animation="@animator/mouth_happy_normal" />
+
+</animated-vector>

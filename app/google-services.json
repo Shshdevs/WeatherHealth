@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "498143942958",
+    "project_id": "weatherhealth-54111",
+    "storage_bucket": "weatherhealth-54111.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498143942958:android:1949f0bf4632945b8cc2bf",
+        "android_client_info": {
+          "package_name": "com.praktika.weatherhealth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498143942958-82o7gjnpmflm9bqish0i1l7mi2vnt0ll.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praktika.weatherhealth",
+            "certificate_hash": "538b489d1af9c640649178f299fd55eb9cca5398"
+          }
+        },
+        {
+          "client_id": "498143942958-cbtsk731tnqmfnctelbs4ug27u49nq0d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMQQoHFwq-ImLWDSB2uNl1jVY3yZV4GpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498143942958-cbtsk731tnqmfnctelbs4ug27u49nq0d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,382 @@
+<resources>
+    <string name="app_name">WeatherHealth</string>
+    <string name="default_web_client">498143942958-cbtsk731tnqmfnctelbs4ug27u49nq0d.apps.googleusercontent.com</string>
+    <string name="unknown_value">Неизвестно</string>
+    <string name="undefined">Не указан</string>
+    <string name="something_went_wrong">Что-то пошло не так!…</string>
+    <string name="something_went_wrong_desc">Пожалуйста, попробуйте ещё раз!</string>
+
+    <string name="loading">Загрузка…</string>
+    <string name="retry">Попробовать снова</string>
+
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <string name="risk_level_low">Низкий риск</string>
+    <string name="risk_level_medium">Средний риск</string>
+    <string name="risk_level_high">Высокий риск</string>
+
+    <string name="time_of_day_morning">Утро</string>
+    <string name="time_of_day_day">День</string>
+    <string name="time_of_day_evening">Вечер</string>
+    <string name="time_of_day_night">Ночь</string>
+
+    <string name="symptom_headache">Головная боль</string>
+    <string name="symptom_migraine">Мигрень</string>
+    <string name="symptom_dizziness">Головокружение</string>
+    <string name="symptom_weakness">Слабость</string>
+    <string name="symptom_fatigue">Усталость</string>
+    <string name="symptom_joint_pain">Боль в суставах</string>
+    <string name="symptom_back_pain">Боль в спине</string>
+    <string name="symptom_heart_palpitation">Учащённое сердцебиение</string>
+    <string name="symptom_pressure_spike">Скачок давления</string>
+    <string name="symptom_low_pressure">Пониженное давление</string>
+    <string name="symptom_irritability">Раздражительность</string>
+    <string name="symptom_anxiety">Тревожность</string>
+    <string name="symptom_insomnia">Бессонница</string>
+    <string name="symptom_drowsiness">Сонливость</string>
+    <string name="symptom_nausea">Тошнота</string>
+    <string name="symptom_breathing_discomfort">Дискомфорт при дыхании</string>
+
+    <string name="risk_reason_pressure_drop">Падение атмосферного давления</string>
+    <string name="risk_reason_pressure_rise">Рост атмосферного давления</string>
+    <string name="risk_reason_pressure_swing">Резкий перепад давления</string>
+    <string name="risk_reason_temperature_drop">Падение температуры</string>
+    <string name="risk_reason_temperature_rise">Рост температуры</string>
+    <string name="risk_reason_temperature_swing">Резкий перепад температуры</string>
+    <string name="risk_reason_high_humidity">Высокая влажность</string>
+    <string name="risk_reason_low_humidity">Низкая влажность</string>
+    <string name="risk_reason_strong_wind">Сильный ветер</string>
+    <string name="risk_reason_precipitation">Осадки</string>
+    <string name="risk_reason_thunderstorm">Гроза</string>
+    <string name="risk_reason_geomagnetic_storm">Геомагнитная буря</string>
+    <string name="risk_reason_low_sunlight">Мало солнечного света</string>
+    <string name="risk_reason_heat_stress">Тепловая нагрузка</string>
+    <string name="risk_reason_cold_stress">Холодовая нагрузка</string>
+    <string name="risk_reason_high_pollen">Высокий уровень пыльцы</string>
+
+    <string name="recommendation_desc_drink_water">Поддерживайте водный баланс в течение дня.</string>
+    <string name="recommendation_desc_reduce_physical_activity">Избегайте интенсивных нагрузок и переутомления.</string>
+    <string name="recommendation_desc_avoid_stress">Сохраняйте спокойный ритм дня и уменьшайте напряжение.</string>
+    <string name="recommendation_desc_rest_more">Делайте перерывы и давайте организму восстановиться.</string>
+    <string name="recommendation_desc_sleep_earlier">Ранний сон поможет улучшить восстановление организма.</string>
+    <string name="recommendation_desc_monitor_blood_pressure">Следите за показателями давления в течение дня.</string>
+    <string name="recommendation_desc_avoid_overheating">Не находитесь долго на жаре и регулярно пейте воду.</string>
+    <string name="recommendation_desc_keep_warm">Сохраняйте тепло тела и избегайте переохлаждения.</string>
+    <string name="recommendation_desc_ventilate_room">Свежий воздух помогает снизить усталость и сонливость.</string>
+    <string name="recommendation_desc_prepare_medication_by_doctor">Держите при себе препараты, назначенные врачом.</string>
+    <string name="recommendation_desc_avoid_long_walks">Избегайте долгих прогулок и нагрузок на улице.</string>
+    <string name="recommendation_desc_limit_caffeine">Снизьте употребление кофе и энергетиков сегодня.</string>
+    <string name="recommendation_desc_protect_from_wind">Используйте шарф, капюшон и тёплую одежду.</string>
+    <string name="recommendation_desc_check_pollen_exposure">По возможности сократите контакт с аллергенами.</string>
+    <string name="recommendation_desc_use_breathing_practices">Сделайте несколько спокойных дыхательных упражнений.</string>
+
+    <string name="risk_reason_desc_pressure_rise">Повышение давления может вызвать спазмы сосудов и ухудшение самочувствия.</string>
+    <string name="risk_reason_desc_pressure_drop">Снижение давления увеличивает нагрузку на сосуды и вызывает слабость.</string>
+    <string name="risk_reason_desc_pressure_swing">Резкие скачки давления тяжело переносятся метеочувствительными людьми.</string>
+    <string name="risk_reason_desc_temperature_rise">Быстрое потепление может усиливать усталость и перегрев организма.</string>
+    <string name="risk_reason_desc_temperature_drop">Похолодание повышает нагрузку на сосуды и суставы.</string>
+    <string name="risk_reason_desc_temperature_swing">Резкие перепады температуры нарушают адаптацию организма.</string>
+    <string name="risk_reason_desc_high_humidity">Высокая влажность может усиливать слабость и чувство тяжести.</string>
+    <string name="risk_reason_desc_low_humidity">Сухой воздух способен вызывать раздражение слизистых и дискомфорт.</string>
+    <string name="risk_reason_desc_strong_wind">Сильный ветер может провоцировать головную боль и переохлаждение.</string>
+    <string name="risk_reason_desc_precipitation">Осадки нередко сопровождаются изменением давления и самочувствия.</string>
+    <string name="risk_reason_desc_thunderstorm">Гроза сопровождается нестабильной погодой и перепадами давления.</string>
+    <string name="risk_reason_desc_geomagnetic_storm">Магнитная активность может усиливать головную боль и слабость.</string>
+    <string name="risk_reason_desc_low_sunlight">Недостаток солнечного света снижает бодрость и настроение.</string>
+    <string name="risk_reason_desc_heat_stress">Жара увеличивает риск перегрева, слабости и обезвоживания.</string>
+    <string name="risk_reason_desc_cold_stress">Холод повышает нагрузку на сердце, сосуды и суставы.</string>
+    <string name="risk_reason_desc_high_pollen">Высокая концентрация пыльцы может усиливать аллергические реакции.</string>
+
+    <string name="health_category_hypotonic">Гипотоник</string>
+    <string name="health_category_hypertonic">Гипертоник</string>
+    <string name="health_category_joint_disease">Заболевания суставов</string>
+    <string name="health_category_migraine">Мигрень</string>
+    <string name="health_category_general">Общая категория</string>
+    <string name="connection_error">Ошибка загрузки</string>
+    <string name="predictions_error">Ваш прогноз ещё не готов</string>
+
+    <string name="recommendation_drink_water">Пейте больше воды</string>
+    <string name="recommendation_reduce_physical_activity">Снизьте физическую нагрузку</string>
+    <string name="recommendation_avoid_stress">Избегайте стресса</string>
+    <string name="recommendation_rest_more">Больше отдыхайте</string>
+    <string name="recommendation_sleep_earlier">Лягте спать пораньше</string>
+
+    <string name="recommendation_monitor_blood_pressure">Контролируйте артериальное давление</string>
+    <string name="recommendation_avoid_overheating">Избегайте перегрева</string>
+    <string name="recommendation_keep_warm">Одевайтесь теплее</string>
+    <string name="recommendation_ventilate_room">Проветрите помещение</string>
+
+    <string name="recommendation_prepare_medication_by_doctor">Подготовьте назначенные врачом лекарства</string>
+    <string name="recommendation_avoid_long_walks">Избегайте долгих прогулок</string>
+    <string name="recommendation_limit_caffeine">Ограничьте кофеин</string>
+    <string name="recommendation_protect_from_wind">Защититесь от ветра</string>
+    <string name="recommendation_check_pollen_exposure">Проверьте уровень пыльцы</string>
+    <string name="recommendation_use_breathing_practices">Используйте дыхательные практики</string>
+
+    <string name="weather_temperature">Температура</string>
+    <string name="weather_pressure">Давление</string>
+    <string name="weather_humidity">Влажность</string>
+    <string name="weather_wind_speed">Ветер</string>
+    <string name="weather_precipitation">Осадки</string>
+    <string name="weather_kp_index">Kp-индекс</string>
+    <string name="weather_thunderstorm_probability">Гроза</string>
+    <string name="weather_cloud_cover">Облачность</string>
+    <string name="weather_sunshine_duration">Солнце</string>
+    <string name="weather_pollen_index">Пыльца</string>
+
+    <string name="activity_level_none">Нет активности</string>
+    <string name="activity_level_low">Низкий</string>
+    <string name="activity_level_medium">Средний</string>
+    <string name="activity_level_high">Высокий</string>
+    <string name="activity_level_very_high">Очень высокий</string>
+
+    <string name="predictions">Прогноз</string>
+    <string name="diary">Дневник</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="stats">Статистика</string>
+    <string name="prediction_details">Детали прогноза</string>
+
+    <string name="possible_symptoms">Возможные симптомы</string>
+    <string name="possible_risk_reasons">Причины риска</string>
+    <string name="view_recommendations">Просмотреть рекомендации</string>
+    <string name="recommendations">Рекомендации</string>
+    <string name="weather_condition">Погодные условия</string>
+    <string name="no_symptoms_predicted">Ухудшение самочувствия не ожидается</string>
+
+    <string name="view_all">Развернуть список</string>
+    <string name="disclaimer">Информация носит справочный характер и не является медицинским заключением. При ухудшении самочувствия обратитесь к специалисту.</string>
+
+
+    <string name="month_january">января</string>
+    <string name="month_february">февраля</string>
+    <string name="month_march">марта</string>
+    <string name="month_april">апреля</string>
+    <string name="month_may">мая</string>
+    <string name="month_june">июня</string>
+    <string name="month_july">июля</string>
+    <string name="month_august">августа</string>
+    <string name="month_september">сентября</string>
+    <string name="month_october">октября</string>
+    <string name="month_november">ноября</string>
+    <string name="month_december">декабря</string>
+
+    <string name="week_monday">Понедельник</string>
+    <string name="week_tuesday">Вторник</string>
+    <string name="week_wednesday">Среда</string>
+    <string name="week_thursday">Четверг</string>
+    <string name="week_friday">Пятница</string>
+    <string name="week_saturday">Суббота</string>
+    <string name="week_sunday">Воскресенье</string>
+
+    <string name="forecast_based_on">Прогноз составлен на основе погоды и вашей персональной модели</string>
+    <string name="forecast_for_day">Прогноз самочувствия</string>
+
+    <string name="auth_quote">Прогноз самочувствия на основе погоды</string>
+    <string name="sign_in_quote">Рады видеть вас снова</string>
+    <string name="sign_up_quote">Начнём заботу о себе вместе</string>
+
+    <!--    AuthStrings-->
+    <string name="create_account">Создать аккаунт</string>
+    <string name="sign_in">Войти</string>
+    <string name="sign_in_account">Войти в аккаунт</string>
+    <string name="create">Создать</string>
+
+    <string name="or_continue_with">или</string>
+    <string name="password">Пароль</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="wrong_password">Не верный пароль</string>
+    <string name="paswword_length_error">Длина пароля должна быть от 5 до 20 символов</string>
+
+    <string name="invalid_email">Некорректный email</string>
+    <string name="passwords_dont_match">Пароли не совпадают</string>
+    <string name="email_sign_up_collision">Email уже занят</string>
+
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="continue_with_google">Продолжить с Google</string>
+    <string name="already_signed_up">Уже есть аккаунт?</string>
+    <string name="not_signed_up">Нет аккаунта?</string>
+
+    <string name="signing_in">Вход в аккаунта…</string>
+    <string name="signing_up">Регистрация…</string>
+
+
+    <!--    Create Diary Entry-->
+    <string name="condition_note">Запись состояния</string>
+    <string name="how_do_you_feel">1. Как вы себя чувствуете?</string>
+    <string name="rate_you_condition">Оцените своё самочувстие по шкале от 1 до 10</string>
+    <string name="today">Сегодня: </string>
+    <string name="very_bad">очень плохо</string>
+    <string name="bad">плохо</string>
+    <string name="normal">нормально</string>
+    <string name="good">хорошо</string>
+    <string name="very_good">очень хорошо</string>
+
+    <string name="what_are_your_symptoms">4. Что вас беспокоит?</string>
+    <string name="choose_your_symptoms">Выберите симптомы</string>
+
+    <string name="water_today">2. Вода за день</string>
+    <string name="how_much_water">Сколько стаканов выпито</string>
+    <string name="one_liter"> литр</string>
+    <string name="two_four_liter"> литра</string>
+    <string name="plural_liters"> литров</string>
+    <string name="recommended_litres">Рекомендуемая норма: 1.5–2л</string>
+
+    <string name="coffee_today">3. Кофе</string>
+    <string name="how_much_coffee">Сколько чашек выпито</string>
+    <string name="one_cup"> чашка</string>
+    <string name="two_four_cups"> чашки</string>
+    <string name="plural_cups"> чашек</string>
+    <string name="no_coffee">Прекрасно</string>
+    <string name="coffee_okay">Умеренно</string>
+    <string name="coffee_much">Много</string>
+    <string name="coffee_too_much">Очень много</string>
+
+
+    <string name="drugs">5. Лекарства</string>
+    <string name="have_you_drug">Принимали ли вы сегодня лекарства?</string>
+
+    <string name="additional">6. Дополнительно (необязательно)</string>
+    <string name="pulse">Пульс</string>
+    <string name="sleepQuality">Сон</string>
+    <string name="stressScore">Cтресс</string>
+    <string name="activity_level">Активность</string>
+    <string name="of">из</string>
+    <string name="hours">ч</string>
+    <string name="beat_in_min">уд/мин</string>
+
+    <string name="save_note">Сохранить запись</string>
+
+    <!--    Diary-->
+    <string name="your_entries">Ваши записи</string>
+    <string name="day_summary">Итог за день</string>
+    <string name="day_summary_water">Вода</string>
+    <string name="day_summary_coffee">Кофе</string>
+    <string name="day_summary_stress">Стресс</string>
+    <string name="day_summary_activity">Активность</string>
+    <string name="day_summary_pulse">Пульс</string>
+    <string name="day_summary_l">л</string>
+    <string name="day_summary_entries">Записей</string>
+    <string name="day_today">Сегодня</string>
+
+    <string name="medications_taken">Лекарства приняты</string>
+    <string name="medications_not_taken">Лекарства не приняты</string>
+    <string name="wellbeing">Самочувствие</string>
+
+    <string name="no_entries_today">Сегодня ещё нет записей</string>
+    <string name="no_entries_past">За этот день нет записей</string>
+    <string name="no_entries_future">Этот день ещё не наступил</string>
+    <string name="no_entries_today_desc">Добавьте первую запись, чтобы отслеживать самочувствие и симптомы</string>
+    <string name="no_entries_past_desc">Похоже в этот день вы ничего не добавляли</string>
+    <string name="no_entries_future_desc">Записи на будущую даты появятся здесь позже</string>
+    <string name="no_entries_today_action">Добавить запись</string>
+
+    <!--    Notifications-->
+    <string name="notification_forecast_title">Прогноз самочувствия на </string>
+    <string name="notification_good_day">Прекрасный день! Посмотрите прогноз погоды.</string>
+    <string name="notification_bad_day">Ожидается ухудшение самочувствия.</string>
+    <string name="notification_symptoms">Возможные симптомы: </string>
+    <string name="notification_check_recommendations">Посмотрите рекомендации в приложении</string>
+    <string name="notification_today"> сегодня</string>
+    <string name="notification_tomorrow"> завтра</string>
+
+    <!-- Stats -->
+    <string name="stat_wellbeing_chart">Самочувствие по дням</string>
+    <string name="stats_subtitle">Ваше здоровье и погодные факторы</string>
+    <string name="stat_average_30_days">Среднее за 30 дней: </string>
+    <string name="stat_average_7_days">Среднее за 7 дней: </string>
+    <string name="stat_average_0">Добавьте записи в дневник, чтобы увидеть динамику самочувствия</string>
+    <string name="stat_average_4">За период самочувствие часто было сниженным</string>
+    <string name="stat_average_6">Самочувствие менялось, стоит обратить внимание на повторяющиеся факторы</string>
+    <string name="stat_average_8">В целом ваше самочувствие остаётся стабильным</string>
+    <string name="stat_average_else">В целом самочувствие за период хорошее</string>
+
+    <string name="stats_seven_days">7 дней</string>
+    <string name="stats_thirty_days">30 дней</string>
+
+    <string name="stats_personal_triggers">Персональные триггеры</string>
+    <string name="stats_personal_triggers_desc">Что чаще связано с ухудшением самочувствия</string>
+    <string name="stats_strong_influnce">сильное влияние</string>
+    <string name="stats_medium_influence">умеренное влияние</string>
+    <string name="stats_low_influence">слабое влияние</string>
+    <string name="stats_often_symptoms">Частые симптомы</string>
+    <string name="stats_often_symptoms_desc">Чаще всего вы отмечаете</string>
+    <string name="stats_hidden_symptoms">симптома</string>
+    <string name="stats_period_summary">Итоги в приложении</string>
+    <string name="stats_period_summary_desc">За время с нами</string>
+
+    <string name="stats_wellbeing">Среднее самочувствие</string>
+    <string name="stats_main_trigger">Главный триггер</string>
+    <string name="stats_entries">Записей</string>
+    <string name="stats_often_symptom">Частый симптом</string>
+
+    <!--  Profile  -->
+    <string name="profile_filled">Профиль заполнен</string>
+    <string name="profile_not_filled">Профиль не заполнен</string>
+    <string name="profile_in_app_since">С нами с </string>
+    <string name="profile_personal_info">Персональные данные</string>
+    <string name="profile_date_of_birth">Дата рождения</string>
+    <string name="profile_health_category">Категория здоровья</string>
+    <string name="profile_health_params">Параметры здоровья</string>
+    <string name="profile_meteosensitivity">Метеочувствительность</string>
+    <string name="profile_meteosensitivity_high">Высокая</string>
+    <string name="profile_meteosensitivity_medium">Средняя</string>
+    <string name="profile_meteosensitivity_low">Низкая</string>
+    <string name="profile_is_used_for_personalization">Используется для персонализации прогнозов</string>
+    <string name="profile_user_model"> Ваша модель</string>
+    <string name="profile_model_is_not_trained">Персональная модель ещё не обучена</string>
+    <string name="profile_model_is_trained">Персональная модель обучена</string>
+    <string name="profile_model_is_not_trained_desc">Пока прогноз и рекомендации строятся на основе общих показателей и базовых правил. Когда у вас появится больше записей, приложение сможет точнее учитывать ваши особенности.</string>
+    <string name="profile_model_is_trained_desc">Прогноз и рекомендации подбираются на основе ваших записей дневника.</string>
+    <string name="profile_model_type">Тип модели: </string>
+    <string name="profile_model_entries">Записей: </string>
+    <string name="profile_model_updated">Обновлена: </string>
+    <string name="profile_location">Локация</string>
+    <string name="profile_location_is_used_for_forecast">Используется для прогноза</string>
+
+    <string name="profile_location_is_active">Геопозиция активна</string>
+    <string name="profile_location_is_not_active">Геопозиция не активна</string>
+    <string name="profile_edit_profile">Редактировать</string>
+
+    <!--    Onboarding Form-->
+    <string name="onboarding_form_title">Стартовая ранкета</string>
+    <string name="onboarding_form_title_desc">Расскажите о себе</string>
+    <string name="onboarding_form_your_name">Как вас зовут?</string>
+    <string name="onboarding_form_your_name_placeholder">Иван Иванов</string>
+    <string name="onboarding_form_your_name_max_length_error">Пожалуйста, введите имя не длинее 35 символов</string>
+    <string name="onboarding_form_incorrect_date_format">Некорректный формат даты</string>
+
+    <string name="onboarding_form_your_birth_date">Когда вы родились?</string>
+    <string name="onboarding_form_health_category">Какая у вас группа здоровья?</string>
+    <string name="onboarding_form_meteosensitivity">Как вы оцениваете свою зависимость от погодный изменений?</string>
+    <string name="onboarding_form_commit">Подтвердить</string>
+
+    <!--    Settings-->
+    <string name="settings_change_my_profile_info">Изменить профиль</string>
+    <string name="settings_change_my_password">Сброс пароля</string>
+    <string name="settings_log_out">Выйти из аккаунта</string>
+    <string name="settings_notifications">Настройки уведомлений</string>
+
+    <string name="notifications_settings_show_push">Получать уведомления</string>
+    <string name="notifications_settings_show_high_risk_push_only">Получать только уведомления о повышенном риске</string>
+    <string name="notifications_settings_allowed_hours">Часы уведомлений</string>
+    <string name="notifications_settings_allowed_hours_desc">Будем присылать уведомления только в разрешённые часы</string>
+    <string name="notifications_settings_search_symptoms">Поиск симптомов…</string>
+    <string name="notifications_settings_allowed_hours_from">С</string>
+    <string name="notifications_settings_allowed_hours_to">до</string>
+    <string name="notifications_settings_show_symptoms">Уведомления о симптомах</string>
+    <string name="notifications_settings_show_symptoms_desc">Укажите только те симптомы, о которых хотите получать уведомления</string>
+    <string name="notifications_settings_show_symptoms_desc_ps">Не указывайте симптомы, о которых не хотите получать уведомления</string>
+
+    <string name="log_out_alert_title">Внимание! Вы собираетесь выйти из аккаунта</string>
+    <string name="log_out_alert_subtitle">Вы уверены?</string>
+    <string name="log_out_alert_yes">Да! Выйти из аккаунта</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="reset_password_alert_title">Сброс пароля</string>
+    <string name="reset_password_alert_desc">Для сброса пароля нажмите «Получить ссылку». Ссылка для сброса пароля будет отправлена на вашу почту.</string>
+    <string name="reset_password_alert_send_link">Получить ссылку</string>
+    <string name="reset_password_alert_close">Закрыть</string>
+
+</resources>
